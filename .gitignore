@@ -1,0 +1,3 @@
+.streamlit/secrets.toml
+business.db
+.DS_Store
